@@ -18,4 +18,4 @@ The _ControllerPresenter_ itself gets the data from the view and processes this 
 
 The data which the presenter receives from the _ButtonManager_ and the _MotionDetector_ it sends to the simulator through Bluetooth. The presenter gets from the previous activity an established Bluetooth-connection as _BluetoothService_ with which he can communicate with the simulator.
 
-If the user closes the activity or the Bluetooth-connection is closed, the app will return to the _MainActivity_
+If the user closes the activity or the Bluetooth-connection is closed, the app will return to the _MainActivity_.
